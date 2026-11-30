@@ -181,18 +181,6 @@
  },
  {
   "lang": "fr",
-  "title": "Nouvelle expo City Hall : Nathalie Fouarge",
-  "url": "https://www.wezembeek-oppem.be/fr/nouvelle-expo-city-hall-nathalie-fouarge",
-  "start": "2026-11-02T00:00:00",
-  "end": "2026-12-01T00:00:00",
-  "all_day": true,
-  "location": "City Hall - accueil",
-  "category": "Exposition",
-  "subtitle": "",
-  "uid": "a368fb42db8859b6b1de@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
   "title": "Digicafé",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/599/digicafe",
   "start": "2026-11-03T14:00:00",
@@ -505,18 +493,6 @@
  },
  {
   "lang": "fr",
-  "title": "Wezembeek Thursday Festival - Mega Jam Session",
-  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/617/wezembeek-thursday-festival-mega-jam-session",
-  "start": "2026-12-03T19:30:00",
-  "end": "2026-12-03T23:59:00",
-  "all_day": false,
-  "location": "Bâtiment Merlijn",
-  "category": "Concert",
-  "subtitle": "",
-  "uid": "620597406e1df2c89f0b@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
   "title": "Café Alzheimer (FR)",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/526/cafe-alzheimer-fr",
   "start": "2026-12-08T14:00:00",
@@ -709,6 +685,18 @@
  },
  {
   "lang": "fr",
+  "title": "Babycafé",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/318/babycafe",
+  "start": "2026-12-17T10:00:00",
+  "end": "2026-12-17T12:00:00",
+  "all_day": false,
+  "location": "Centre de rencontre Agora",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "acdcf33ca3f26be552e8@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
   "title": "Permanence \"Groeipakket\" décembre",
   "url": "https://www.wezembeek-oppem.be/fr/permanences-groeipakket",
   "start": "2026-12-17T10:00:00",
@@ -740,7 +728,7 @@
   "all_day": false,
   "location": "Buurtcentrum Forum",
   "category": "Conférence ou congrès",
-  "subtitle": "",
+  "subtitle": "Inscription préalable nécessaire",
   "uid": "40bf56d851b6ba8a6f0a@agenda-wezembeek-oppem"
  },
  {

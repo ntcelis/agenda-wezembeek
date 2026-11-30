@@ -181,18 +181,6 @@
  },
  {
   "lang": "nl",
-  "title": "Nieuwe expo City Hall: Nathalie Fouarge",
-  "url": "https://www.wezembeek-oppem.be/nieuwe-expo-city-hall-nathalie-fouarge",
-  "start": "2026-11-02T00:00:00",
-  "end": "2026-12-01T00:00:00",
-  "all_day": true,
-  "location": "City Hall - onthaalruimte",
-  "category": "Tentoonstelling",
-  "subtitle": "",
-  "uid": "7d119ae75bf049fbbd30@agenda-wezembeek-oppem"
- },
- {
-  "lang": "nl",
   "title": "Digicafé",
   "url": "https://www.wezembeek-oppem.be/activiteiten/detail/599/digicafe",
   "start": "2026-11-03T14:00:00",
@@ -505,18 +493,6 @@
  },
  {
   "lang": "nl",
-  "title": "Wezembeek Thursday Festival - Mega Jam Session",
-  "url": "https://www.wezembeek-oppem.be/wezembeek-thursday-festival-mega-jam-session",
-  "start": "2026-12-03T19:30:00",
-  "end": "2026-12-03T23:59:00",
-  "all_day": false,
-  "location": "Gebouw Merlijn",
-  "category": "Concert",
-  "subtitle": "",
-  "uid": "88f9f87821ccb23e3a4f@agenda-wezembeek-oppem"
- },
- {
-  "lang": "nl",
   "title": "Café Alzheimer (FR)",
   "url": "https://www.wezembeek-oppem.be/activiteiten/detail/526/cafe-alzheimer-fr",
   "start": "2026-12-08T14:00:00",
@@ -706,6 +682,18 @@
   "category": "Type onbepaald",
   "subtitle": "",
   "uid": "c7eb4ebf703985de17be@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "nl",
+  "title": "Babycafé",
+  "url": "https://www.wezembeek-oppem.be/activiteiten/detail/318/babycafe",
+  "start": "2026-12-17T10:00:00",
+  "end": "2026-12-17T12:00:00",
+  "all_day": false,
+  "location": "Ontmoetingscentrum Agora",
+  "category": "Type onbepaald",
+  "subtitle": "",
+  "uid": "df2e1bdb03e337b205d4@agenda-wezembeek-oppem"
  },
  {
   "lang": "nl",
