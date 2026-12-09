@@ -493,42 +493,6 @@
  },
  {
   "lang": "fr",
-  "title": "Marché de Noël de quartier",
-  "url": "https://www.wezembeek-oppem.be/fr/marche-de-noel-de-quartier",
-  "start": "2026-12-09T14:00:00",
-  "end": "2026-12-09T17:00:00",
-  "all_day": false,
-  "location": "Centre Forum (grande salle)",
-  "category": "Marché, brocante ou kermesse",
-  "subtitle": "",
-  "uid": "8c78ac76ae1c421d8ba5@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
-  "title": "SENtalks: \"Het alledaags vergeten. Wat moet ik ermee?\"",
-  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/695/sentalks-het-alledaags-vergeten-wat-moet-ik-ermee",
-  "start": "2026-12-09T14:00:00",
-  "end": "2026-12-09T15:30:00",
-  "all_day": false,
-  "location": "GC de Kam",
-  "category": "Conférence ou congrès",
-  "subtitle": "",
-  "uid": "bf865562c587b1204d4d@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
-  "title": "Babycafé",
-  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/318/babycafe",
-  "start": "2026-12-10T10:00:00",
-  "end": "2026-12-10T12:00:00",
-  "all_day": false,
-  "location": "Centre de rencontre Agora",
-  "category": "Catégorie non déterminé",
-  "subtitle": "",
-  "uid": "14d14c149758e7a0422a@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
   "title": "Babycafé atelier musical",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/427/babycafe-atelier-musical",
   "start": "2026-12-10T10:00:00",
@@ -553,7 +517,7 @@
  },
  {
   "lang": "fr",
-  "title": "Séance d'information : louer dans les règles de l'art – une introduction aux droits et obligations du bailleur",
+  "title": "Annulation: Séance d'information louer dans les règles de l'art",
   "url": "https://www.wezembeek-oppem.be/fr/seance-dinformation-louer-dans-les-regles-de-lart-une-introduction-aux-droits-et-obligations-du-bail",
   "start": "2026-12-10T19:30:00",
   "end": "2026-12-10T21:00:00",
@@ -634,6 +598,18 @@
   "category": "Cours avec sessions ouvertes",
   "subtitle": "",
   "uid": "5439f9e0fc3c1f1e1ea9@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
+  "title": "Conseil communal",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/714/conseil-communal",
+  "start": "2026-12-14T20:00:00",
+  "end": null,
+  "all_day": false,
+  "location": "City Hall - salle des mariages et du conseil (+3)",
+  "category": "Catégorie non déterminé",
+  "subtitle": "Suivez le conseil communal en direct ou en différé",
+  "uid": "e4a6b9ab8acb9d508c23@agenda-wezembeek-oppem"
  },
  {
   "lang": "fr",
