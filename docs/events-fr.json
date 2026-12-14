@@ -517,22 +517,10 @@
  },
  {
   "lang": "fr",
-  "title": "Résilience pendant la grossesse, l'accouchement et le début de la parentalité (NL)",
-  "url": "https://www.wezembeek-oppem.be/fr/resilience-pendant-la-grossesse-laccouchement-et-les-premiers-temps-de-la-parentalite",
-  "start": "2026-12-14T19:30:00",
-  "end": "2026-12-14T21:00:00",
-  "all_day": false,
-  "location": "",
-  "category": "Cours avec sessions ouvertes",
-  "subtitle": "",
-  "uid": "5439f9e0fc3c1f1e1ea9@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
   "title": "Conseil communal",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/714/conseil-communal",
   "start": "2026-12-14T20:00:00",
-  "end": null,
+  "end": "2026-12-14T22:00:00",
   "all_day": false,
   "location": "City Hall - salle des mariages et du conseil (+3)",
   "category": "Catégorie non déterminé",
