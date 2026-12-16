@@ -541,18 +541,6 @@
  },
  {
   "lang": "nl",
-  "title": "Alzheimercafé (NL)",
-  "url": "https://www.wezembeek-oppem.be/alzheimer-cafe",
-  "start": "2026-12-16T14:00:00",
-  "end": "2026-12-16T16:00:00",
-  "all_day": false,
-  "location": "OCMW gebouw",
-  "category": "Type onbepaald",
-  "subtitle": "",
-  "uid": "be0a623379e151f3e2d5@agenda-wezembeek-oppem"
- },
- {
-  "lang": "nl",
   "title": "Voorleesmoment in de bib",
   "url": "https://www.wezembeek-oppem.be/activiteiten/detail/633/voorleesmoment-in-de-bib",
   "start": "2026-12-16T14:30:00",
@@ -620,8 +608,20 @@
   "all_day": false,
   "location": "Buurtcentrum Forum",
   "category": "Lezing of congres",
-  "subtitle": "Vooraf inschrijven noodzakelijk",
+  "subtitle": "Geannuleerd wegens te weinig inschrijvingen",
   "uid": "ff666de3cd2c0ae28133@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "nl",
+  "title": "Digicafé",
+  "url": "https://www.wezembeek-oppem.be/activiteiten/detail/598/digicafe",
+  "start": "2026-12-22T14:00:00",
+  "end": "2026-12-22T16:00:00",
+  "all_day": false,
+  "location": "Ontmoetingscentrum Agora",
+  "category": "Type onbepaald",
+  "subtitle": "",
+  "uid": "99b0daad95456b6fba2b@agenda-wezembeek-oppem"
  },
  {
   "lang": "nl",

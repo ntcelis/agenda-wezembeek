@@ -541,18 +541,6 @@
  },
  {
   "lang": "fr",
-  "title": "Alzheimer Café (NL)",
-  "url": "https://www.wezembeek-oppem.be/fr/alzheimer-cafe-nl",
-  "start": "2026-12-16T14:00:00",
-  "end": "2026-12-16T16:00:00",
-  "all_day": false,
-  "location": "bâtiment du CPAS",
-  "category": "Catégorie non déterminé",
-  "subtitle": "",
-  "uid": "12bfb9c448196360fe41@agenda-wezembeek-oppem"
- },
- {
-  "lang": "fr",
   "title": "Séance de lecture à la bibliothèque",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/633/seance-de-lecture-a-la-bibliotheque",
   "start": "2026-12-16T14:30:00",
@@ -620,8 +608,20 @@
   "all_day": false,
   "location": "Buurtcentrum Forum",
   "category": "Conférence ou congrès",
-  "subtitle": "Inscription préalable nécessaire",
+  "subtitle": "Annulé en raison d'un nombre d'inscriptions insuffisant",
   "uid": "40bf56d851b6ba8a6f0a@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
+  "title": "Digicafé",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/598/digicafe",
+  "start": "2026-12-22T14:00:00",
+  "end": "2026-12-22T16:00:00",
+  "all_day": false,
+  "location": "Centre de rencontre Agora",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "e653a5f21803f8faf138@agenda-wezembeek-oppem"
  },
  {
   "lang": "fr",
