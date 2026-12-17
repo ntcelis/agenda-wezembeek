@@ -386,7 +386,7 @@ def hhmm(dt: datetime, lang: str) -> str:
 
 def window_for(today: date) -> tuple[date, date]:
     """Jeudi de publication le plus récent (aujourd'hui si on est jeudi) + 10 jours."""
-    start = today - timedelta(days=(today.weekday() - PUBLISH_WEEKDAY) % 7)
+    start = today + timedelta(days=(PUBLISH_WEEKDAY - today.weekday()) % 7)
     return start, start + timedelta(days=WINDOW_DAYS - 1)
 
 
