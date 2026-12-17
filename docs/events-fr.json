@@ -769,6 +769,18 @@
  },
  {
   "lang": "fr",
+  "title": "Séance de lecture à la bibliothèque",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/712/seance-de-lecture-a-la-bibliotheque",
+  "start": "2027-01-20T14:30:00",
+  "end": "2027-01-20T17:00:00",
+  "all_day": false,
+  "location": "Bibliothèque publique communale",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "5dc270c949f89e51dcb2@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
   "title": "Rendez-vous citoyens: plan de gestion du patrimoine communal",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/708/rendez-vous-citoyens-plan-de-gestion-du-patrimoine-communal",
   "start": "2027-01-20T20:00:00",
@@ -913,6 +925,18 @@
  },
  {
   "lang": "fr",
+  "title": "Séance de lecture à la bibliothèque",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/712/seance-de-lecture-a-la-bibliotheque",
+  "start": "2027-02-17T14:30:00",
+  "end": "2027-02-17T17:00:00",
+  "all_day": false,
+  "location": "Bibliothèque publique communale",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "dd2bde415c7688f7a6ca@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
   "title": "Digicafé",
   "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/598/digicafe",
   "start": "2027-02-23T14:00:00",
@@ -994,6 +1018,18 @@
   "category": "Catégorie non déterminé",
   "subtitle": "",
   "uid": "1f09af44f1f1b05e42e4@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
+  "title": "Séance de lecture à la bibliothèque",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/712/seance-de-lecture-a-la-bibliotheque",
+  "start": "2027-03-17T14:30:00",
+  "end": "2027-03-17T17:00:00",
+  "all_day": false,
+  "location": "Bibliothèque publique communale",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "407c608208b59bd9e81e@agenda-wezembeek-oppem"
  },
  {
   "lang": "fr",
