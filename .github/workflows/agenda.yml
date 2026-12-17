@@ -3,7 +3,7 @@ name: Mise à jour de l'agenda
 on:
   schedule:
     # Tous les jours à 6h00 (heure belge d'été) — et donc le jeudi matin aussi
-    - cron: "0 4 * * *"
+    - cron: "23 */4 * * *"
   workflow_dispatch:      # bouton « Run workflow » pour lancer à la main
   push:
     branches: [main]
