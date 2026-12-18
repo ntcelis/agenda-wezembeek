@@ -697,7 +697,7 @@
  },
  {
   "lang": "nl",
-  "title": "Samenplantactie: plant mee voor een nog groener park",
+  "title": "Samenplantactie: plant mee aan een groen park",
   "url": "https://www.wezembeek-oppem.be/samenplantactie",
   "start": "2027-01-16T13:00:00",
   "end": "2027-01-16T17:00:00",
@@ -802,6 +802,18 @@
   "category": "Markt, braderie of kermis",
   "subtitle": "",
   "uid": "e88fae8ed2244182826f@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "nl",
+  "title": "Milieuraad",
+  "url": "https://www.wezembeek-oppem.be/milieuraadbijeenkomst",
+  "start": "2027-02-01T19:00:00",
+  "end": "2027-02-01T21:00:00",
+  "all_day": false,
+  "location": "City Hall - trouw & raadzaal",
+  "category": "Type onbepaald",
+  "subtitle": "",
+  "uid": "6374a70307deba188180@agenda-wezembeek-oppem"
  },
  {
   "lang": "nl",

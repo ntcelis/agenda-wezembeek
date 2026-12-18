@@ -697,7 +697,7 @@
  },
  {
   "lang": "fr",
-  "title": "Plantation citoyenne: un parc encore plus vert",
+  "title": "Plantation citoyenne : un nouveau parc vert",
   "url": "https://www.wezembeek-oppem.be/fr/plantation-citoyenne",
   "start": "2027-01-16T13:00:00",
   "end": "2027-01-16T17:00:00",
@@ -802,6 +802,18 @@
   "category": "Marché, brocante ou kermesse",
   "subtitle": "",
   "uid": "0f9d9047b329126ff906@agenda-wezembeek-oppem"
+ },
+ {
+  "lang": "fr",
+  "title": "Conseil de l'environnement",
+  "url": "https://www.wezembeek-oppem.be/fr/activiteiten/detail/716/conseil-de-lenvironnement",
+  "start": "2027-02-01T19:00:00",
+  "end": "2027-02-01T21:00:00",
+  "all_day": false,
+  "location": "",
+  "category": "Catégorie non déterminé",
+  "subtitle": "",
+  "uid": "3e8399d0209fb26fcedc@agenda-wezembeek-oppem"
  },
  {
   "lang": "fr",
