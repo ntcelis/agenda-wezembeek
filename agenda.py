@@ -385,14 +385,20 @@ def hhmm(dt: datetime, lang: str) -> str:
 
 
 def window_for(today: date) -> tuple[date, date]:
-    """Jeudi de publication le plus récent (aujourd'hui si on est jeudi) + 10 jours."""
+    """Prochain jeudi de publication (aujourd'hui si on est jeudi) + 10 jours."""
     start = today + timedelta(days=(PUBLISH_WEEKDAY - today.weekday()) % 7)
     return start, start + timedelta(days=WINDOW_DAYS - 1)
 
 
-def build_message(events: list[Event], lang: str, today: date, pages_url: str) -> str:
+PERIOD_OFFSETS = (-7, 0, 7)     # période précédente, actuelle, suivante (en jours)
+
+
+def build_message(events: list[Event], lang: str, today: date, pages_url: str,
+                  offset_days: int = 0) -> str:
     t = TEXTS[lang]
     w_start, w_end = window_for(today)
+    w_start += timedelta(days=offset_days)
+    w_end += timedelta(days=offset_days)
     win_s = datetime.combine(w_start, datetime.min.time())
     win_e = datetime.combine(w_end + timedelta(days=1), datetime.min.time())
 
@@ -517,18 +523,36 @@ def build_public_page(events, lang, today, pages_url, stamp) -> str:
     return page(t["page_title"], "".join(parts), lang)
 
 
-def build_whatsapp_page(messages: dict[str, str], today: date, stamp) -> str:
-    w_s, w_e = window_for(today)
-    blocks = []
-    for lang, label in (("fr", "Communauté FR"), ("nl", "Gemeenschap NL")):
-        blocks.append(
-            f"<section class='card'><b>{label}</b><div class='btns'>"
-            f"<button class='btn' onclick=\"copy('{lang}',this)\">📋 Copier / Kopiëren</button>"
-            f"<a class='btn alt' href='https://wa.me/?text={requests.utils.quote(messages[lang])}'>Ouvrir WhatsApp</a></div>"
-            f"<textarea id='{lang}'>{html.escape(messages[lang])}</textarea></section>")
-    body = (f"<header><h1>Messages WhatsApp</h1><p>Semaine du {nice_day(w_s,'fr')} au {nice_day(w_e,'fr')} "
-            f"· généré le {stamp:%d/%m/%Y %H:%M}</p></header>" + "".join(blocks) +
-            "<script>function copy(id,b){const t=document.getElementById(id);t.select();"
+def build_whatsapp_page(messages: dict[str, dict[int, str]], today: date, stamp) -> str:
+    """Page interne : les messages FR/NL pour la période précédente, actuelle et suivante."""
+    w_s, _ = window_for(today)
+    short = lambda d: f"{d.day}/{d.month}"
+    tabs, blocks = [], []
+    for off in PERIOD_OFFSETS:
+        s_ = w_s + timedelta(days=off)
+        e_ = s_ + timedelta(days=WINDOW_DAYS - 1)
+        active = " active" if off == 0 else ""
+        tabs.append(f"<button class='tab{active}' data-p='{off}' onclick=\"show('{off}')\">"
+                    f"<b>Jeudi {short(s_)}</b><span>→ sam. {short(e_)}</span></button>")
+        for lang, label in (("fr", "Chaîne FR"), ("nl", "Kanaal NL")):
+            tid = f"{lang}{off}".replace("-", "m")
+            msg = messages[lang][off]
+            blocks.append(
+                f"<section class='card period' data-p='{off}'{'' if off == 0 else ' hidden'}>"
+                f"<b>{label}</b> <small>· {nice_day(s_, 'fr')} au {nice_day(e_, 'fr')}</small><div class='btns'>"
+                f"<button class='btn' onclick=\"copy('{tid}',this)\">📋 Copier / Kopiëren</button>"
+                f"<a class='btn alt' href='https://wa.me/?text={requests.utils.quote(msg)}'>Ouvrir WhatsApp</a></div>"
+                f"<textarea id='{tid}'>{html.escape(msg)}</textarea></section>")
+    css = ("<style>.tabs{display:flex;gap:8px;margin:8px 0 4px}"
+           ".tab{flex:1;cursor:pointer;border:1.5px solid var(--accent);background:transparent;color:var(--accent);"
+           "border-radius:10px;padding:8px 6px;font:inherit;display:flex;flex-direction:column;align-items:center;line-height:1.25}"
+           ".tab span{font-size:.85rem;opacity:.85}.tab.active{background:var(--accent);color:var(--accent-ink)}</style>")
+    body = (css + f"<header><h1>Messages WhatsApp</h1><p>Choisissez la période (du jeudi au samedi suivant) "
+            f"· généré le {stamp:%d/%m/%Y %H:%M}</p></header>"
+            f"<div class='tabs'>{''.join(tabs)}</div>" + "".join(blocks) +
+            "<script>function show(p){document.querySelectorAll('.period').forEach(s=>s.hidden=s.dataset.p!==p);"
+            "document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.p===p))}"
+            "function copy(id,b){const t=document.getElementById(id);t.select();"
             "navigator.clipboard.writeText(t.value).then(()=>{b.textContent='✓ Copié';setTimeout(()=>b.textContent='📋 Copier / Kopiëren',2000)})}</script>")
     html_page = page("Messages WhatsApp", body, "fr")
     return html_page.replace("<head>", "<head><meta name='robots' content='noindex'>")
@@ -562,8 +586,8 @@ def main(argv=None) -> int:
         (OUT / f"events-{lang}.json").write_text(
             json.dumps([asdict(e) for e in events], ensure_ascii=False, indent=1), encoding="utf-8")
         (OUT / f"agenda-{lang}.ics").write_text(build_ics(events, lang, stamp), encoding="utf-8", newline="")
-        messages[lang] = build_message(events, lang, today, pages_url)
-        (OUT / f"whatsapp-{lang}.txt").write_text(messages[lang], encoding="utf-8")
+        messages[lang] = {off: build_message(events, lang, today, pages_url, off) for off in PERIOD_OFFSETS}
+        (OUT / f"whatsapp-{lang}.txt").write_text(messages[lang][0], encoding="utf-8")
         (OUT / ("index.html" if lang == "fr" else "nl.html")).write_text(
             build_public_page(events, lang, today, pages_url, stamp), encoding="utf-8")
         print(f"{lang}: {len(fresh)} activités sur le site, {len(events)} dans le calendrier")
