@@ -1,12 +1,34 @@
 📅 *Agenda van Wezembeek-Oppem*
-_van donderdag 31 december tot zaterdag 9 januari_
+_van donderdag 7 januari tot zaterdag 16 januari_
 
 Hallo allemaal! Dit zijn de geplande activiteiten in onze gemeente:
 
-*Dinsdag 5 januari*
-▪️ 14u–16u · *Digicafé*
-   📍 OCMW-gebouw
-   🔗 https://www.wezembeek-oppem.be/activiteiten/detail/599/digicafe
+*Zondag 10 januari*
+▪️ 14u–17u · *Repair Café*
+   📍 GC de Kam
+   🔗 https://www.wezembeek-oppem.be/activiteiten/detail/677/repair-cafe
+
+*Maandag 11 januari*
+▪️ 20u–22u · *Gratis sportavond Fit en Gezond Heren (40+)*
+   📍 Heilig Hartcollege
+   🔗 https://www.wezembeek-oppem.be/activiteiten/detail/705/gratis-sportavond-fit-en-gezond-heren-40
+
+*Dinsdag 12 januari*
+▪️ 14u–16u · *Café Alzheimer (FR)*
+   📍 OCMW gebouw
+   🔗 https://www.wezembeek-oppem.be/activiteiten/detail/526/cafe-alzheimer-fr
+
+*Woensdag 13 januari*
+▪️ 14u–16u · *Alzheimercafé (NL)*
+   📍 OCMW gebouw
+   🔗 https://www.wezembeek-oppem.be/alzheimer-cafe
+▪️ 20u15–22u30 · *Intermezzo film & lezing 'Les Cévennes, le chemin de Stevenson' (FR)*
+   📍 Sint-Jozefzaal
+   🔗 https://www.wezembeek-oppem.be/activiteiten/detail/706/intermezzo-film-lezing-les-cevennes-le-chemin-de-stevenson-fr
+
+*Zaterdag 16 januari*
+▪️ 13u–17u · *Samenplantactie: plant mee aan een groen park*
+   🔗 https://www.wezembeek-oppem.be/samenplantactie
 
 🗓️ De volledige agenda en abonneren in je eigen kalender:
 https://ntcelis.github.io/agenda-wezembeek/nl.html

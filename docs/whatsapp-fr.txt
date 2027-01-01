@@ -1,12 +1,34 @@
 📅 *Agenda de Wezembeek-Oppem*
-_du jeudi 31 décembre au samedi 9 janvier_
+_du jeudi 7 janvier au samedi 16 janvier_
 
 Bonjour à toutes et à tous ! Voici les activités prévues dans notre commune :
 
-*Mardi 5 janvier*
-▪️ 14h00–16h00 · *Digicafé*
-   📍 Bâtiment du CPAS
-   🔗 https://www.wezembeek-oppem.be/fr/activiteiten/detail/599/digicafe
+*Dimanche 10 janvier*
+▪️ 14h00–17h00 · *Repair Café*
+   📍 GC de Kam
+   🔗 https://www.wezembeek-oppem.be/fr/activiteiten/detail/677/repair-cafe
+
+*Lundi 11 janvier*
+▪️ 20h00–22h00 · *Soirée sportive gratuite Fit en Gezond Heren (40+)*
+   📍 Heilig Hartcollege
+   🔗 https://www.wezembeek-oppem.be/fr/activiteiten/detail/705/soiree-sportive-gratuite-fit-en-gezond-heren-40
+
+*Mardi 12 janvier*
+▪️ 14h00–16h00 · *Café Alzheimer (FR)*
+   📍 bâtiment du CPAS
+   🔗 https://www.wezembeek-oppem.be/fr/activiteiten/detail/526/cafe-alzheimer-fr
+
+*Mercredi 13 janvier*
+▪️ 14h00–16h00 · *Alzheimer Café (NL)*
+   📍 bâtiment du CPAS
+   🔗 https://www.wezembeek-oppem.be/fr/alzheimer-cafe-nl
+▪️ 20h15–22h30 · *Intermezzo film & conférence "Les Cévennes, le chemin de Stevenson"*
+   📍 Salle Saint Joseph
+   🔗 https://www.wezembeek-oppem.be/fr/activiteiten/detail/706/intermezzo-film-conference-les-cevennes-le-chemin-de-stevenson
+
+*Samedi 16 janvier*
+▪️ 13h00–17h00 · *Plantation citoyenne : un nouveau parc vert*
+   🔗 https://www.wezembeek-oppem.be/fr/plantation-citoyenne
 
 🗓️ Tout l'agenda et l'abonnement à votre calendrier :
 https://ntcelis.github.io/agenda-wezembeek/
